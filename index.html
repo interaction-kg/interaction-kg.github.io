@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a1016">
+<meta name="description" content="Watch a household robot play out two plans side by side. Switch rooms, inspect retrieved knowledge and share any scene.">
+<meta property="og:title" content="Interaction KG · Dinner and a reading light">
+<meta property="og:description" content="Compare what a home robot does with and without retrieved knowledge. Watch the 80-second film.">
+<meta property="og:image" content="https://wulixianming.github.io/rooms.jpg">
+<title>Interaction KG · Dinner and a reading light</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css?rev=4">
+</head>
+<body>
+<header><div class="wrap header">
+<div class="brand"><img width="34" height="34" src="mark.svg" alt=""><span data-z="交互知识图谱">Interaction KG</span></div>
+<div class="tools"><button id="lang" class="subtle">中文</button>
+<button id="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8 15.5 5M9 15.7l6.5 3.1"/><circle cx="6.2" cy="12" r="3.5"/><circle cx="18.1" cy="4.5" r="3"/><circle cx="18.1" cy="19.5" r="3"/></svg><span data-z="分享视频">Share video</span></button>
+</div></div></header>
+<main class="wrap">
+<div class="hero">
+<div><h1 id="title">Dinner and a reading light</h1><p id="intro"></p></div>
+<div class="switcher" aria-label="Film">
+<button data-mode="rooms" aria-pressed="true" data-z="场景对比">Compare scenes</button><button data-mode="graph" aria-pressed="false" data-z="图谱与执行">Graph + replay</button>
+</div></div>
+<div class="grid">
+<div class="left">
+<div class="viewer" id="viewer">
+<video controls playsinline preload="metadata" id="video" aria-label="Interaction KG plan replay with English narration and subtitles" poster="rooms.jpg?rev=4"></video>
+<span id="busy" hidden></span><button id="start" aria-label="Play video"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M10 5 31 18 10 31Z"/></svg></button>
+</div>
+<div class="meta"><span id="now"></span><div class="actions">
+<button class="subtle" id="moment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.2 14.8 5.6-5.6m-8 2.2-2.5 2.5a4.1 4.1 0 0 0 5.8 5.8l3.2-3.2m3.9-3.9 2.5-2.5a4.1 4.1 0 0 0-5.8-5.8l-3.2 3.2"/></svg><span data-z="复制此刻链接">Link to this moment</span></button>
+<a id="download" download="interaction-kg.mp4" href="rooms.mp4"><svg viewBox="0 0 24 24"><path d="M12 15V3m-5 8 5 5 5-5M4 16v5h16v-5"/></svg>MP4</a></div></div>
+</div>
+<aside><div class="rail"><h2 data-z="跳转到片段">Chapters</h2><span id="duration"></span></div><nav id="chapters" aria-label="Chapters"></nav></aside>
+</div>
+<section id="notes"><div class="headline"><h2 data-z="两组计划差在哪？">What changed in the plans?</h2>
+<span class="hint" data-z="每组 3 次">3 plans per group</span></div>
+<div class="rows trio" id="rows"></div></section>
+<details><summary data-z="如何理解这些结果">About the comparison</summary><p id="method"></p></details>
+<details id="textdetails"><summary data-z="中文解说词 · 点击跳转">English transcript · select a line to play</summary><div id="script"></div></details>
+<footer><span data-z="原创 3D 动画 · 英文合成旁白 · 中文字幕">Original 3D animation · AI narration · English captions</span><a id="subs" download href="rooms.vtt" data-z="中文 VTT">English VTT</a></footer>
+</main>
+<dialog id="copydialog"><form method="dialog"><label for="copytext" data-z="复制下方链接">Copy this link</label><input readonly id="copytext"><button data-z="完成">Done</button></form></dialog>
+<output id="message" role="status"></output>
+<script src="transcripts.js?rev=4"></script><script src="film.js?rev=4"></script>
+</body></html>

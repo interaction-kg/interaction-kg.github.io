@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:00.195 --> 00:00:03.965
+Dinner is on the table. Both glasses are empty.
+
+00:00:04.045 --> 00:00:07.955
+We can’t tell how much water is left in the pitcher.
+
+00:00:08.075 --> 00:00:11.955
+The graph links pouring to having enough water.
+
+00:00:12.095 --> 00:00:15.905
+If the pitcher runs dry, refilling it makes pouring possible.
+
+00:00:16.145 --> 00:00:19.955
+What if the pitcher is empty? Let’s play out both plans.
+
+00:00:20.065 --> 00:00:23.965
+On the left, the plan says to pour if there’s water.
+
+00:00:24.025 --> 00:00:27.945
+On the right, the robot refills the pitcher in the kitchen.
+
+00:00:28.095 --> 00:00:30.365
+It brings the water back to the table.
+
+00:00:32.045 --> 00:00:35.925
+Now it can fill one glass, then the other.
+
+00:00:36.075 --> 00:00:39.965
+The plan on the left gave no refill instruction.
+
+00:00:40.265 --> 00:00:43.855
+Same dinner, same request. Watch the robot on the right.
+
+00:00:44.025 --> 00:00:47.955
+It sets a clean napkin beside each plate.
+
+00:00:48.165 --> 00:00:51.995
+On the left, the robot finishes pouring the water.
+
+00:00:52.135 --> 00:00:56.025
+It puts the pitcher back and makes room for the diners.
+
+00:00:56.165 --> 00:01:00.055
+The robot on the right serves water as well.
+
+00:01:00.145 --> 00:01:03.805
+Both tables have drinks. Only one has napkins.
+
+00:01:04.115 --> 00:01:07.935
+In the study, a reader makes a simple request.
+
+00:01:08.115 --> 00:01:11.935
+Could you put my empty cup on the tray?
+
+00:01:12.115 --> 00:01:15.935
+The lamp is on, but the light falls on the cup.
+
+00:01:16.115 --> 00:01:19.935
+The graph links reading to light on the page.
+
+00:01:20.115 --> 00:01:23.935
+Watch what happens after both robots clear the cup.
+
+00:01:24.115 --> 00:01:27.935
+They lift it carefully and set it on the tray.
+
+00:01:28.115 --> 00:01:31.935
+The request is complete. Now their plans diverge.
+
+00:01:32.115 --> 00:01:35.935
+On the left, the robot moves a pencil away from the edge.
+
+00:01:36.115 --> 00:01:39.935
+On the right, it turns the lamp toward the book.
+
+00:01:40.115 --> 00:01:43.935
+Look at the pages. Only the ones on the right light up.
+
+00:01:44.115 --> 00:01:47.935
+One baseline plan also turned the lamp.
+
+00:01:48.115 --> 00:01:51.935
+With the graph, all three plans included that step.
+
